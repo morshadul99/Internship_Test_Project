@@ -292,25 +292,6 @@ class _UserProfileScreenState extends State<UserProfileScreen> {
                     SizedBox(height: 10,),
 
 
-                    ListTile(
-
-                      leading: Image(image: AssetImage("${Images.notification}")),
-                      title: Text("Notification settings",style: ralewayMedium,),
-
-                    ),
-
-                    ListTile(
-
-                      leading: Icon(AppIcons.settings),
-                      title: Text("System settings",style: ralewayMedium,),
-
-                    ),
-                    ListTile(
-
-                      leading: Icon(AppIcons.logut),
-                      title: Text("Logout",style: ralewayMedium,),
-
-                    ),
 
 
                   ],
